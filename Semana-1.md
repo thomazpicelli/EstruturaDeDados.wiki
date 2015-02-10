@@ -19,12 +19,13 @@ Analisar um algoritmo significa estudar o seu comportamento frente a **diferente
 Quando se analisa um determinado algoritmo, respostas são obtidas para as seguintes questões:
 * Qual é o custo de usar um dado algoritmo para resolver um problema específico?
 * Qual é o algoritmo de menor custo possível para resolver um problema particular? 
+
 Exemplo: é possível estimar o número mínimo de comparações necessárias para ordenar n números através de comparações sucessivas?
-Quando conseguimos determinar o menor custo possível (limite inferior) para resolver problemas de uma classe, temos a medida da dificuldade inerente para
-resolver tais problemas. Quando o custo de um algoritmo é igual ao menor custo possível, então chamamos o algoritmo de ótimo. Considerações sobre análise de algoritmos e limite inferior:
- Dado um certo problema P deseja-se descobrir: qual função representa o limite inferior para a resolução deste problema. Ou seja, qualquer que seja o algoritmo escolhido sua função complexidade será equivalente ou pior que o limite inferior.
- Dado um algoritmo A que resolve o problema P, qual função complexidade deste algoritmo? Se a complexidade de A for equivalente em ordem de grandeza ao limite inferior do problema, então, pode-se dizer que o algoritmo A é ótimo.
-3. Função de Custo ou Função de Complexidade
+Quando conseguimos determinar o menor custo possível (limite inferior) para resolver problemas de uma classe, temos a medida da dificuldade inerente para resolver tais problemas. Quando o custo de um algoritmo é igual ao menor custo possível, então chamamos o algoritmo de ótimo. Considerações sobre análise de algoritmos e limite inferior:
+* Dado um certo problema P deseja-se descobrir: qual função representa o limite inferior para a resolução deste problema. Ou seja, qualquer que seja o algoritmo escolhido sua função complexidade será equivalente ou pior que o limite inferior.
+* Dado um algoritmo A que resolve o problema P, qual função complexidade deste algoritmo? Se a complexidade de A for equivalente em ordem de grandeza ao limite inferior do problema, então, pode-se dizer que o algoritmo A é ótimo.
+
+### Função de Custo ou Função de Complexidade
 Chamamos de f(n) a medida de tempo necessária para executar um algoritmo de tamanho n. Tamanho de um algoritmo é o tamanho de entrada do algoritmo que resolve o problema. Exemplos:
  A busca em uma lista de N elementos ou a ordenação de uma lista de N elementos, requerem mais operações à medida que n cresce;
  O cálculo do fatorial de N tem o seu número de operações aumentado com o aumento de N;
