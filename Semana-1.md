@@ -4,9 +4,9 @@
 Exercícios: Aleatório e lastDigit.
 
 ## Aula 02
-### Introdução
+### Introdução à Análise de Algoritmos
 
-Analise de eficiência de algoritmos. Escrever o código que leve menos tempo e mantem sua funcionalidade. Existe sempre um valor minimo de tempo (operações que um código leva para ser executado, sendo possível medir esse tempo usando funções matemáticas). 
+Um algoritmo é um conjunto finito de passos que devem ser seguidos e que atuam sobre um conjunto de dados de entrada para se chegar à solução de um problema. Esses problemas que têm um algoritmo definido são chamados de **problemas computáveis**. Nem sempre um problema computável é tratável, ou seja, os recursos computacionais utilizados são limitados (tempo de processamento e espaço de memória), e portanto, podem impedir a execução de um determinado algoritmo. Por este motivo, é importante notar que um mesmo problema pode ser resolvido por muitos algoritmos diferentes.
 
 ``
 k = 0 
@@ -22,4 +22,3 @@ laço dentro de laço é sempre ao quadrao. 3, ao cubo.
 
 ### Analise assintótica
 classes de comportamento.
-
