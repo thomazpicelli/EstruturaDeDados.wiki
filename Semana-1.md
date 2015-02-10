@@ -27,30 +27,27 @@ Quando conseguimos determinar o menor custo possível (limite inferior) para res
 
 ### Função de Custo ou Função de Complexidade
 Chamamos de f(n) a medida de tempo necessária para executar um algoritmo de tamanho n. Tamanho de um algoritmo é o tamanho de entrada do algoritmo que resolve o problema. Exemplos:
- A busca em uma lista de N elementos ou a ordenação de uma lista de N elementos, requerem mais operações à medida que n cresce;
- O cálculo do fatorial de N tem o seu número de operações aumentado com o aumento de N;
- A determinação dos valores da série de Fibonacci envolve uma quantidade de adições proporcional ao valor de N;
+* A busca em uma lista de N elementos ou a ordenação de uma lista de N elementos, requerem mais operações à medida que n cresce;
+* O cálculo do fatorial de N tem o seu número de operações aumentado com o aumento de N;
+* A determinação dos valores da série de Fibonacci envolve uma quantidade de adições proporcional ao valor de N;
 É a complexidade de tempo. Neste caso, tempo, não é no sentido horário. É o número de vezes que determinada operação considerada relevante é executada.
 Exemplo 1:
 Considere o algoritmo para encontrar o maior elemento de um vetor de inteiros A[n], onde n>=1
-.
-.
-.
+``
 temp=A[0];
 for (i=1;i<n;i++)
 if (A[i] > temp)
 temp = A[i];
 max=temp;
-.
-.
-.
+``
+
 f(n) = n-1, para n>0
 Seja f uma função de complexidade tal que f(n) é o número de comparações entre
 os elementos de A, se A contiver n elementos. Logo:
 Provando que o algoritmo é ótimo:
-TEOREMA: Qualquer algoritmo para encontrar o maior elemento de um conjunto
+* TEOREMA: Qualquer algoritmo para encontrar o maior elemento de um conjunto
 com n elementos, n>0, faz pelo menos n-1 comparações.
-PROVA: Cada um dos n-1 elementos tem que ser mostrado, através de
+* PROVA: Cada um dos n-1 elementos tem que ser mostrado, através de
 comparações, que é menor do que algum outro elemento. Logo, n-1 comparações
 são necessárias.
 O custo é uniforme sobre todos os problemas de tamanho n. Já para um algoritmo
@@ -58,6 +55,7 @@ de ordenação, por exemplo, isto não ocorre: se os dados de entrada já estive
 quase ordenados, então o algoritmo pode ter que trabalhar menos.
 4. Exercícios
 1. Quanto vale k no final do seguinte procedimento?
+``
 k  0
 para i  1 até n faça
 para j  i até n faça
@@ -137,36 +135,38 @@ para j  1 até n*n faça
 S1  S1 + 1
 fim-para
 fim-para
-5. Cenários
- Melhor caso: corresponde ao menor tempo de execução sobre todas as
+``
+### Cenários
+* Melhor caso: corresponde ao menor tempo de execução sobre todas as
 possíveis entradas de tamanho n. Desta forma, os dados de entrada
 favorecem a execução do algoritmo, implicando no menor consumo de tempo
 para execução.
- Pior caso: corresponde ao maior tempo de execução sobre todas as entradas
+* Pior caso: corresponde ao maior tempo de execução sobre todas as entradas
 de tamanho n. O custo de um algoritmo no pior caso é o limite superior da
 função f(n). Desta forma, os dados de entrada desfavorecem a execução do
 algoritmo, implicando no maior consumo de tempo para execução.
- Caso médio (caso esperado): corresponde a média dos tempos de execução
+* Caso médio (caso esperado): corresponde a média dos tempos de execução
 de todas as entradas de tamanho n. Neste caso, leva-se em consideração a
 distribuição de probabilidades, onde todas as entradas possíveis são
 igualmente possíveis.
 Exemplo 2:
-PROBLEMA: cada registro contém uma chave única que é utilizada para
+* PROBLEMA: cada registro contém uma chave única que é utilizada para
 recuperar registros do arquivo. Dada uma chave qualquer, o problema consiste em
 localizar o registro que contenha esta chave.
-SOLUÇÃO: uso da pesquisa sequencial. Seja f uma função de complexidade tal
+* SOLUÇÃO: uso da pesquisa sequencial. Seja f uma função de complexidade tal
 que f(n) é o número de vezes que a chave de consulta é comparada com a chave
 de cada registro.
-MELHOR CASO: o registro procurado é o primeiro a ser consultado
+* MELHOR CASO: o registro procurado é o primeiro a ser consultado
 f (n)  1
-PIOR CASO: o registro procurado é o último a ser consultado, ou não está
+* PIOR CASO: o registro procurado é o último a ser consultado, ou não está
 presente no arquivo
 f (n)  n
-CASO MÉDIO: considerando que toda pesquisa recupera um registro e que não
+* CASO MÉDIO: considerando que toda pesquisa recupera um registro e que não
 existe pesquisa sem sucesso, temos: pi como a probabilidade de que o i-ésimo
 registro seja procurado, e considerando que para recuperar o i-ésimo registro são
 necessárias i comparações. pi = 1/n (todo registro tem a mesma possibilidade de
 se acessado)
+``
 1 2 3 n f (n)  1.p  2.p  3.p  .... n.p
 (1 2 3 ... )
 1
@@ -191,11 +191,10 @@ f n
 
 n
 f n
+``
 Exemplo 3:
 Algoritmo para encontrar o maior e o menor elemento de um vetor A[n], N>=1
-.
-.
-.
+`
 max=A[0];
 min=A[0];
 for (i=1;i<n;i++)
@@ -204,18 +203,15 @@ max=A[i];
 if (A[i]<min)
 min=A[i];
 }
-.
-.
-.
+`
+
 f(n) = número de comparações entre os elementos de A
 f(n) = 2. (n-1)
 para n>0 e para o pior, melhor e caso médio
 Exemplo 3.1:
 Algoritmo para encontrar o maior e o menor elemento de um vetor A[n], N>=1
 (melhorado)
-.
-.
-.
+`
 max=A[0];
 min=A[0];
 for (i=1;i<n;i++)
@@ -225,28 +221,13 @@ else
 if (A[i]<min)
 min=A[i];
 }
-.
-.
-.
-MELHOR CASO: quando os elementos de A estão em ordem crescente
+`
+* MELHOR CASO: quando os elementos de A estão em ordem crescente
 f(n) = n – 1
-PIOR CASO: quando os elementos de A estão em ordem decrescente
+* PIOR CASO: quando os elementos de A estão em ordem decrescente
 f(n) = 2. (n –1)
-CASO MÉDIO: quando A[i] > max a metade das vezes
+* CASO MÉDIO: quando A[i] > max a metade das vezes
 f(n) = (3n –3) / 2
-TABELA COMPARATIVA
-Melhor caso
-Pior caso
-Caso Médio
-Exemplo 3
-2. (n-1)
-2. (n-1)
-2. (n-1)
-Exemplo 3.1
-n-1
-2. (n-1)
-(3n –3) / 2
-Para se conhecer o limite inferior de uma classe de algoritmos, deve-se fazer com que o algoritmo trabalhe o máximo, aumentando n para valores bastante significativos.
 ### Análise Assintótica
 Ao ver uma expressão com n+10 ou n2 +1, a maioria das pessoas pensa automaticamente em valores pequenos de n. A análise de algoritmos faz exatamente o contrário: ignora valores pequenos e concentra-se nos valores enormes de n.
 Para valores enormes de n, as funções n2, (3/2)n2, 999 n2 , n2/1000, n2 + 100n crescem com a mesma velocidade e portanto, são todas equivalentes. Esse tipo de matemática, interessada em valores enormes de n, é chamada de assintótica. Essas funções pertencem a mesma ordem e, portanto, são equivalentes.
@@ -258,19 +239,19 @@ Usualmente é utilizada a notação O (Big O) para denotar essa função. Dizemo
 Ao dizermos que uma função de complexidade f(n) é da ordem n2 , queremos dizer que as duas funções f(n) e n2 tendem a infinito com a mesma velocidade.
 f(n) = O(n2)
 A análise assintótica permite comparar funções complexidades f(n) de diferentes algoritmos, agrupando-as em classes de equivalência. Logo, dado um problema P que possua uma coleção de algoritmos {A} que o resolvem, é possível escolher aqueles que sejam mais eficientes com base na determinação de suas funções complexidade. Ou seja, a análise assintótica é a simplificação matemática que viabiliza a análise de algoritmos.
-PRINCIPAIS CLASSES DE COMPORTAMENTO
-f(n) = O(1)
-Complexidade Constante, ou seja, o uso do algoritmo independe do tamanho de n. As instruções do algoritmo são executadas um número fixo de vezes
-f(n) = O(n)
-Complexidade Linear, ou seja, se o valor de n dobrar, o número de operações também irá dobrar
-f(n) = O(n2)
-Complexidade Quadrática, ou seja, se n dobrar, o tempo irá quadruplicar.
-f(n) = O(log n)
-Complexidade Logarítmica, ou seja, se n dobrar, o número de operações irá aumentar de uma constante.
-f(n) = O(n log n)
-Complexidade n log n, ou seja, se n dobrar, o número de operações ultrapassa o dobro do tempo de n
-f(n) = O(2n)
-Complexidade Exponencial, ou seja, se n dobrar, o número de operações é elevado ao quadrado
-f(n) = O(n3)
-Complexidade Cúbica, ou seja, se n dobrar o tempo de execução será multiplicado por 8
 
+### Principais Classes de Comportamento
+* f(n) = O(1)
+Complexidade Constante, ou seja, o uso do algoritmo independe do tamanho de n. As instruções do algoritmo são executadas um número fixo de vezes
+* f(n) = O(n)
+Complexidade Linear, ou seja, se o valor de n dobrar, o número de operações também irá dobrar
+* f(n) = O(n2)
+Complexidade Quadrática, ou seja, se n dobrar, o tempo irá quadruplicar.
+* f(n) = O(log n)
+Complexidade Logarítmica, ou seja, se n dobrar, o número de operações irá aumentar de uma constante.
+* f(n) = O(n log n)
+Complexidade n log n, ou seja, se n dobrar, o número de operações ultrapassa o dobro do tempo de n
+* f(n) = O(2n)
+Complexidade Exponencial, ou seja, se n dobrar, o número de operações é elevado ao quadrado
+* f(n) = O(n3)
+Complexidade Cúbica, ou seja, se n dobrar o tempo de execução será multiplicado por 8
