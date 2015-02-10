@@ -247,7 +247,7 @@ n-1
 2. (n-1)
 (3n –3) / 2
 Para se conhecer o limite inferior de uma classe de algoritmos, deve-se fazer com que o algoritmo trabalhe o máximo, aumentando n para valores bastante significativos.
-6. ANÁLISE ASSINTÓTICA
+### Análise Assintótica
 Ao ver uma expressão com n+10 ou n2 +1, a maioria das pessoas pensa automaticamente em valores pequenos de n. A análise de algoritmos faz exatamente o contrário: ignora valores pequenos e concentra-se nos valores enormes de n.
 Para valores enormes de n, as funções n2, (3/2)n2, 999 n2 , n2/1000, n2 + 100n crescem com a mesma velocidade e portanto, são todas equivalentes. Esse tipo de matemática, interessada em valores enormes de n, é chamada de assintótica. Essas funções pertencem a mesma ordem e, portanto, são equivalentes.
 A escolha do algoritmo não é um fator crítico para problemas de tamanho pequeno. O comportamento assintótico de f(n) representa o limite do comportamento do custo quando n cresce. O crescimento assintótico de f(n) representa a velocidade com que a função tende a infinito.
@@ -273,55 +273,4 @@ f(n) = O(2n)
 Complexidade Exponencial, ou seja, se n dobrar, o número de operações é elevado ao quadrado
 f(n) = O(n3)
 Complexidade Cúbica, ou seja, se n dobrar o tempo de execução será multiplicado por 8
-Exemplo
-Algoritmo que manipule n=105 ou 100.000
-Considerando que 1 operação básica leva 1 microssegundo, e que 1 microssegundo = 10-6 segundo
-Ordem de Complexidade Tempo consumido
-O (log n) 0,00002 segundo
-O(n) 0,1 segundo
-O(n log n) 2 segundos
-O(n2) 3 horas
-O(n3) 32 anos
-O(2n) séculos
-TABELA COMPARATIVA
-Função de Custo
-n=10
-n=20
-n=30
-n=40
-n=50
-n=60
-n
-0,00001 seg
-0,00002 seg
-0,00003 seg
-0,00004 seg
-0,00005 seg
-0,00006 seg
-n2
-0,0001 seg
-0,0004 seg
-0,0009 seg
-0,0016 seg
-0,0025 seg
-0,0036 seg
-n3
-0,001 seg
-0,008 seg
-0,027 seg
-0,064 seg
-0,125 seg
-0,216 seg
-2n
-0,001 seg
-1 min
-17 min
-12,7 dias
-35,7 anos
-366 sec
-1 seg = 1000000 instruções
 
-laço dentro de laço é sempre ao quadrao. 3, ao cubo.
-
-### Analise assintótica
-classes de comportamento.
