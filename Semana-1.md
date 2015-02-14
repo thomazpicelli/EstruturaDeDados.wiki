@@ -31,6 +31,7 @@ Chamamos de f(n) a medida de tempo necessária para executar um algoritmo de tam
 * O cálculo do fatorial de N tem o seu número de operações aumentado com o aumento de N;
 * A determinação dos valores da série de Fibonacci envolve uma quantidade de adições proporcional ao valor de N;
 É a complexidade de tempo. Neste caso, tempo, não é no sentido horário. É o número de vezes que determinada operação considerada relevante é executada.
+
 Exemplo 1:
 Considere o algoritmo para encontrar o maior elemento de um vetor de inteiros A[n], onde n>=1
 ``
@@ -53,8 +54,10 @@ são necessárias.
 O custo é uniforme sobre todos os problemas de tamanho n. Já para um algoritmo
 de ordenação, por exemplo, isto não ocorre: se os dados de entrada já estiverem
 quase ordenados, então o algoritmo pode ter que trabalhar menos.
+
 4. Exercícios
 1. Quanto vale k no final do seguinte procedimento?
+
 ``
 k  0
 para i  1 até n faça
@@ -136,6 +139,7 @@ S1  S1 + 1
 fim-para
 fim-para
 ``
+
 ### Cenários
 * Melhor caso: corresponde ao menor tempo de execução sobre todas as
 possíveis entradas de tamanho n. Desta forma, os dados de entrada
@@ -192,9 +196,12 @@ f n
 n
 f n
 ``
+
+
 Exemplo 3:
 Algoritmo para encontrar o maior e o menor elemento de um vetor A[n], N>=1
-`
+
+``
 max=A[0];
 min=A[0];
 for (i=1;i<n;i++)
@@ -203,7 +210,7 @@ max=A[i];
 if (A[i]<min)
 min=A[i];
 }
-`
+``
 
 f(n) = número de comparações entre os elementos de A
 f(n) = 2. (n-1)
@@ -211,6 +218,7 @@ para n>0 e para o pior, melhor e caso médio
 Exemplo 3.1:
 Algoritmo para encontrar o maior e o menor elemento de um vetor A[n], N>=1
 (melhorado)
+
 `
 max=A[0];
 min=A[0];
@@ -222,17 +230,23 @@ if (A[i]<min)
 min=A[i];
 }
 `
+
 * MELHOR CASO: quando os elementos de A estão em ordem crescente
 f(n) = n – 1
 * PIOR CASO: quando os elementos de A estão em ordem decrescente
 f(n) = 2. (n –1)
 * CASO MÉDIO: quando A[i] > max a metade das vezes
 f(n) = (3n –3) / 2
+
+
 ### Análise Assintótica
 Ao ver uma expressão com n+10 ou n2 +1, a maioria das pessoas pensa automaticamente em valores pequenos de n. A análise de algoritmos faz exatamente o contrário: ignora valores pequenos e concentra-se nos valores enormes de n.
 Para valores enormes de n, as funções n2, (3/2)n2, 999 n2 , n2/1000, n2 + 100n crescem com a mesma velocidade e portanto, são todas equivalentes. Esse tipo de matemática, interessada em valores enormes de n, é chamada de assintótica. Essas funções pertencem a mesma ordem e, portanto, são equivalentes.
+
 A escolha do algoritmo não é um fator crítico para problemas de tamanho pequeno. O comportamento assintótico de f(n) representa o limite do comportamento do custo quando n cresce. O crescimento assintótico de f(n) representa a velocidade com que a função tende a infinito.
+
 “É mais importante saber que o número de operações executadas num algoritmo dobra, se dobrarmos o valor de n, do que saber que para n igual a 100 são executadas 100 operações.”
+
 Como as equações que descrevem o comportamento de um dado algoritmo A podem ser muito complexas, várias simplificações podem ser aplicadas. Desta forma, uma expressão exata para a função complexidade f(n) pode não ser encontrada, entretanto, talvez seja possível determinar limitantes para f(n), ou seja:
 f’(n) <f(n) <f’’ (n)
 Usualmente é utilizada a notação O (Big O) para denotar essa função. Dizemos que a função f(n) é O(g(n)), ou seja, para valores suficientemente grandes de n, a função f(n) não será maior que g(n).
