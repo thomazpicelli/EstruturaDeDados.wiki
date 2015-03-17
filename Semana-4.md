@@ -1,15 +1,13 @@
-## Aula 1
+### Aula 1 - Implementação TAD
 
-### Implementação TAD
+Implementação de código dos possíveis métodos de manipulação da coleção dos tipos abstratos de dados.
 
+### Aula 2 - Implementação TAD  
 
-## Aula 2
+#### Atividade Lab:
 
-#### Implementação TAD 
+Finalização da implementação dos métodos mais complexos de manipulação da coleção dos tipos abstratos de dados.
 
-Atividade Lab - Finalização
+### Aula 3 - Pilha
 
-## Aula 3
-
-### Pilha
-
+Introdução aos conceitos de pilha.
