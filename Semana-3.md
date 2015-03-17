@@ -1,5 +1,3 @@
-## Aula 01
-
 ### Aula 01 - Análise de Algoritmos do Quick Sort
 
 Testes feitos com vetores de tamanho progressivo e significativo, anotando a quantidade de comparações que o método faz para concluir a ordenação nas 3 situações que podem ser encontradas:
@@ -21,3 +19,4 @@ O resultado foi anotado em uma tabela, gerando um gráfico que reproduz o compor
 
 ### Aula 03 - TAD
 
+Conceito de Tipo Abstrato de Dados. Documento especificando operações possíveis com uma coleção de tipos de dados genéricos, usado como exemplo um cadastro de vendedores.
