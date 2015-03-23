@@ -9,3 +9,5 @@ Utilizando o conceito de pilhas para resolver expressões escritas no formato RP
 Utilizando o conceito de pilhas para fazer conversão de números inteiros de decimal para hexadecimal.
 
 ### Aula 03
+
+Conceito de Fila.
