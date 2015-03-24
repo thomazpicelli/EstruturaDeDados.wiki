@@ -1,7 +1,9 @@
-### Aula 1
+#### Aula 1
 
-#### Implementação Fila - Inversão dos elementos
+Implementação Fila - Inversão dos elementos
 
-### Aula 2
+#### Aula 2
 
+Exercício - Disputa de pênalti utilizando fila.
+ 
 ### Aula 3
