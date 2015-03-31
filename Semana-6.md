@@ -7,3 +7,5 @@ Implementação Fila - Inversão dos elementos
 Exercício - Disputa de pênalti utilizando fila.
  
 ### Aula 3
+
+Conceito de fila circular.
