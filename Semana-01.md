@@ -1,4 +1,3 @@
-# Semana 01
 ## Aula 01
 
 Exercícios: Aleatório e lastDigit.
