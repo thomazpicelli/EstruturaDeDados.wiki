@@ -4,8 +4,8 @@ Implementação de pilha usando a lista ligada
 
 ### Aula 02
 
-Implementação da fila usando lista ligada
+Entrega atividade - Implementação da fila usando lista ligada
 
 ### Aula 03
 
-Conceito de Arvore
+Conceito de árvore
